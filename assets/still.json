@@ -673,7 +673,7 @@
       "group": [],
       "label": "still01_mayhem",
       "image": "StillThumbnail_bg_mayhem_still01_mosaic_001.webp",
-      "animated": false
+      "animated": true
     },
     {
       "charId": 2019,
@@ -742,7 +742,7 @@
       "charId": 2023,
       "seq": 20,
       "shared": [2023],
-      "group": [2023],
+      "group": [2023, 5122],
       "label": "still01_worker_eidos",
       "image": "StillThumbnail_bg_worker_still01_mosaic_001.webp",
       "animated": false
@@ -751,7 +751,7 @@
       "charId": 2023,
       "seq": 21,
       "shared": [2023],
-      "group": [2023],
+      "group": [2023, 5122],
       "label": "still02_worker_eidos",
       "image": "StillThumbnail_bg_worker_still02_mosaic_001.webp",
       "animated": false
@@ -760,7 +760,7 @@
       "charId": 2023,
       "seq": 70,
       "shared": [2023],
-      "group": [2023],
+      "group": [2023, 5122],
       "label": "log_012",
       "image": "StillThumbnail_bg_worker_storystill01_mosaic_001.webp",
       "animated": false
@@ -2950,7 +2950,7 @@
       "group": [5027, 6086, 6102],
       "label": "vhr_035",
       "image": "StillThumbnail_bg_sigvaldi_storystill02_mosaic_001.webp",
-      "animated": false
+      "animated": true
     },
     {
       "charId": 5028,
@@ -3121,7 +3121,7 @@
       "group": [],
       "label": "still03_folker",
       "image": "StillThumbnail_bg_folker_still03_mosaic_001.webp",
-      "animated": false
+      "animated": true
     },
     {
       "charId": 6108,
@@ -4570,7 +4570,7 @@
       "group": [5087],
       "label": "vhr_035",
       "image": "StillThumbnail_bg_sigvaldi_storystill02_mosaic_001.webp",
-      "animated": false
+      "animated": true
     },
     {
       "charId": 5088,
@@ -4657,7 +4657,7 @@
       "charId": 5089,
       "seq": 70,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "mdr_025",
       "image": "StillThumbnail_bg_deckert_storystill01_mosaic_001.webp",
       "animated": false
@@ -4666,7 +4666,7 @@
       "charId": 5089,
       "seq": 71,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "mdr_028",
       "image": "StillThumbnail_bg_sol_storystill01_mosaic_003.webp",
       "animated": false
@@ -4675,7 +4675,7 @@
       "charId": 5089,
       "seq": 72,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "ord_017",
       "image": "StillThumbnail_bg_dunk_storystill03_mosaic_007.webp",
       "animated": false
@@ -4684,7 +4684,7 @@
       "charId": 5089,
       "seq": 73,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "log_012",
       "image": "StillThumbnail_bg_worker_storystill01_mosaic_001.webp",
       "animated": false
@@ -4720,7 +4720,7 @@
       "charId": 5091,
       "seq": 20,
       "shared": [5091],
-      "group": [5091],
+      "group": [5091, 6148],
       "label": "still02_calhoun_eidos",
       "image": "StillThumbnail_bg_calhoun_still02_mosaic_003.webp",
       "animated": true
@@ -4729,7 +4729,7 @@
       "charId": 5091,
       "seq": 21,
       "shared": [5091],
-      "group": [5091],
+      "group": [5091, 6148],
       "label": "still03_calhoun_eidos",
       "image": "StillThumbnail_bg_calhoun_still03_mosaic_001.webp",
       "animated": true
@@ -4738,7 +4738,7 @@
       "charId": 5091,
       "seq": 50,
       "shared": [5091],
-      "group": [5091],
+      "group": [5091, 6148],
       "label": "main_007_016",
       "image": "StillThumbnail_bg_calhoun_storystill01_mosaic_001.webp",
       "animated": true
@@ -4747,7 +4747,7 @@
       "charId": 5091,
       "seq": 70,
       "shared": [5091],
-      "group": [5091],
+      "group": [5091, 6148],
       "label": "log_014",
       "image": "StillThumbnail_bg_calhoun_storystill02_mosaic_001.webp",
       "animated": true
@@ -5200,6 +5200,15 @@
       "group": [5111],
       "label": "opr_018",
       "image": "StillThumbnail_bg_tsukimaru_storystill01_mosaic_001.webp",
+      "animated": false
+    },
+    {
+      "charId": 5112,
+      "seq": 1,
+      "shared": [5112],
+      "group": [],
+      "label": "still01_tsukimaru",
+      "image": "StillThumbnail_bg_tsukimaru_still01_mosaic_001.webp",
       "animated": false
     },
     {
