@@ -4657,7 +4657,7 @@
       "charId": 5089,
       "seq": 70,
       "shared": [5089],
-      "group": [5089, 6147],
+      "group": [5089],
       "label": "mdr_025",
       "image": "StillThumbnail_bg_deckert_storystill01_mosaic_001.webp",
       "animated": false
@@ -4666,7 +4666,7 @@
       "charId": 5089,
       "seq": 71,
       "shared": [5089],
-      "group": [5089, 6147],
+      "group": [5089],
       "label": "mdr_028",
       "image": "StillThumbnail_bg_sol_storystill01_mosaic_003.webp",
       "animated": false
@@ -4675,7 +4675,7 @@
       "charId": 5089,
       "seq": 72,
       "shared": [5089],
-      "group": [5089, 6147],
+      "group": [5089],
       "label": "ord_017",
       "image": "StillThumbnail_bg_dunk_storystill03_mosaic_007.webp",
       "animated": false
@@ -4684,7 +4684,7 @@
       "charId": 5089,
       "seq": 73,
       "shared": [5089],
-      "group": [5089, 6147],
+      "group": [5089],
       "label": "log_012",
       "image": "StillThumbnail_bg_worker_storystill01_mosaic_001.webp",
       "animated": false
