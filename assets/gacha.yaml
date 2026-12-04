@@ -5520,3 +5520,24 @@
     - name: スピカ
       weight: 0.01
   poolId: 26
+- id: 290
+  nameJa: サンタおじさんが贈る奇跡！イヴの夜には性玩具が枕元にやってくる！？
+  nameEn: A Miracle from Santa Claus! Will Rated-R Toys Show Up by Your Pillow This Christmas Eve?!
+  revival: false
+  start: 12/4/2026
+  end: 1/15/2027 13:00
+  weight:
+    - rarity: 6
+      weight: 0.02
+    - rarity: 5
+      weight: 0.1
+    - rarity: 4
+      weight: 0.5
+    - rarity: 3
+      weight: 0.36
+  pickUp:
+    - name: ザ・ナッツクラッカー カルフーン
+      weight: 0.01
+    - name: スマイルデリバリー クレート
+      weight: 0.01
+  poolId: 26

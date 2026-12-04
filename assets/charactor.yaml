@@ -3574,3 +3574,23 @@
   limited: true
   release: 11/20/2026
   image: FS_6146_1.png
+- id: 366
+  unitId: 5122
+  nameJa: スマイルデリバリー クレート
+  nameEn: All Smiles Deliverer Crate
+  rarity: 5
+  class: fighter
+  deployment: low
+  limited: true
+  release: 12/4/2026
+  image: FS_5122_1.png
+- id: 367
+  unitId: 6148
+  nameJa: ザ・ナッツクラッカー カルフーン
+  nameEn: The Nutcracker Calhoun
+  rarity: 6
+  class: guard
+  deployment: low
+  limited: true
+  release: 12/4/2026
+  image: FS_6148_1.png
