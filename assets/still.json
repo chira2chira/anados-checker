@@ -424,6 +424,15 @@
       "animated": false
     },
     {
+      "charId": 1022,
+      "seq": 70,
+      "shared": [1022],
+      "group": [1022],
+      "label": "log_018",
+      "image": "StillThumbnail_bg_anagura_storystill02_mosaic_C001.webp",
+      "animated": false
+    },
+    {
       "charId": 1023,
       "seq": 70,
       "shared": [1023],
@@ -763,6 +772,15 @@
       "group": [2023, 5122],
       "label": "log_012",
       "image": "StillThumbnail_bg_worker_storystill01_mosaic_001.webp",
+      "animated": false
+    },
+    {
+      "charId": 2023,
+      "seq": 71,
+      "shared": [2023],
+      "group": [2023, 5122],
+      "label": "log_018",
+      "image": "StillThumbnail_bg_anagura_storystill02_mosaic_C001.webp",
       "animated": false
     },
     {
@@ -4159,6 +4177,15 @@
       "animated": false
     },
     {
+      "charId": 5074,
+      "seq": 72,
+      "shared": [5074],
+      "group": [5074],
+      "label": "log_018",
+      "image": "StillThumbnail_bg_anagura_storystill02_mosaic_A001.webp",
+      "animated": false
+    },
+    {
       "charId": 5075,
       "seq": 1,
       "shared": [5075],
@@ -4400,6 +4427,15 @@
       "label": "still01_ginji",
       "image": "StillThumbnail_bg_ginji_still01_mosaic_001.webp",
       "animated": true
+    },
+    {
+      "charId": 6130,
+      "seq": 3,
+      "shared": [6130],
+      "group": [],
+      "label": "still02_ginji",
+      "image": "StillThumbnail_bg_ginji_still02_mosaic_003.webp",
+      "animated": false
     },
     {
       "charId": 5082,
@@ -4687,6 +4723,15 @@
       "group": [5089],
       "label": "log_012",
       "image": "StillThumbnail_bg_worker_storystill01_mosaic_001.webp",
+      "animated": false
+    },
+    {
+      "charId": 5089,
+      "seq": 74,
+      "shared": [5089],
+      "group": [5089],
+      "label": "log_018",
+      "image": "StillThumbnail_bg_anagura_storystill02_mosaic_B001.webp",
       "animated": false
     },
     {
