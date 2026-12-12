@@ -4,6 +4,14 @@ const { i18n } = require("./next-i18next.config");
 const nextConfig = {
   reactStrictMode: true,
   i18n,
+  // VercelのEdge Requestsを抑えるため、/_next/static(JS/CSS等)をBunny CDN経由で配信する。
+  // Pull Zoneのオリジンは本番ドメインのため、プレビュー環境やローカルでは有効にしない
+  // (プレビューのchunkは本番ドメインに存在しない)。
+  // VercelのFirewallで /_next/static/ へのBunnyからの取得をBypassしておく必要がある。
+  assetPrefix:
+    process.env.VERCEL_ENV === "production"
+      ? "https://anados-collection-tracker.b-cdn.net"
+      : undefined,
   // yamlUtil.tsがprocess.cwd()基点でfs.readdirSync("public/static/image/still")を実行するため、
   // Turbopackのファイルトレースがpublic配下の画像(約700MB)をServerless Functionに丸ごと同梱してしまう。
   // publicの読み取りはSSG(still/manager, still/nine-stills)のビルド時のみでランタイムには不要、
