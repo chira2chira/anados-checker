@@ -356,6 +356,15 @@ const groupedByRarity = [7, 6, 5, 4, 3, 2, 1, 0].map((rarity) => ({
 6. **スタイリング**: Emotion でレスポンシブ対応
 7. **動作確認**: `npm run dev` でローカル確認
 
+## 配信構成（Vercel Edge Requests 対策）
+
+Vercel の Edge Requests 上限対策として、静的ファイルは Bunny CDN（`https://anados-collection-tracker.b-cdn.net`）経由で配信している。Pull Zone のオリジンは Vercel 本番ドメイン。
+
+- **画像**: `getImageUrl()` が本番では Bunny の URL を返す
+- **JS/CSS/フォント (`/_next/static`)**: `next.config.js` の `assetPrefix` で Bunny から配信。プレビューのchunkは本番ドメインに存在しないため `VERCEL_ENV === "production"` の時のみ有効
+- **Vercel Firewall**: Bunny のオリジン取得がチャレンジ（429）で弾かれないよう、`/static/image/` と `/_next/static/` を Bypass するルールを設定済み。Bunny 経由で配信するパスを増やす場合はこのルールにも追加すること
+- **prefetch 無効化**: `Container` 内の `Link` は Edge Requests 削減のため prefetch を無効化している
+
 ## 便利なコマンド
 
 ```bash
