@@ -3594,3 +3594,33 @@
   limited: true
   release: 12/4/2026
   image: FS_6148_1.png
+- id: 368
+  unitId: 5123
+  nameJa: クラッカトック
+  nameEn: Crackatuc
+  rarity: 5
+  class: shooter
+  deployment: high
+  limited: false
+  release: 12/18/2026
+  image: FS_5123_1.png
+- id: 369
+  unitId: 6147
+  nameJa: Woof！雪に向かって突撃！ デッカート
+  nameEn: Dashin' Through the Snow, Woof, Woof! Dickert
+  rarity: 6
+  class: fighter
+  deployment: low
+  limited: true
+  release: 12/18/2026
+  image: FS_6147_1.png
+- id: 370
+  unitId: 6149
+  nameJa: ドロボウ！？サンタクロース アナグラ
+  nameEn: A Thieving Santa Claus?! Anagura
+  rarity: 6
+  class: fighter
+  deployment: low
+  limited: true
+  release: 12/18/2026
+  image: FS_6149_1.png

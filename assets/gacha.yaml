@@ -5541,3 +5541,26 @@
     - name: スマイルデリバリー クレート
       weight: 0.01
   poolId: 26
+- id: 291
+  nameJa: ハッピーメリークリスマス！激務のサンタクロースを労るのは……冒険者さましかいない！
+  nameEn: Merry Christmas! Only You, An Adventurer, Can Give Your Overworked Santa a Break!
+  revival: false
+  start: 12/18/2026
+  end: 1/29/2027 13:00
+  weight:
+    - rarity: 6
+      weight: 0.02
+    - rarity: 5
+      weight: 0.1
+    - rarity: 4
+      weight: 0.5
+    - rarity: 3
+      weight: 0.35
+  pickUp:
+    - name: Woof！雪に向かって突撃！ デッカート
+      weight: 0.01
+    - name: ドロボウ！？サンタクロース アナグラ
+      weight: 0.01
+    - name: クラッカトック
+      weight: 0.01
+  poolId: 26
