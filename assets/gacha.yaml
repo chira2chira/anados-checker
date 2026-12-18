@@ -4722,7 +4722,7 @@
   nameEn: Paired Up to Square Up!
   revival: true
   start: 11/6/2026
-  end: 12/18/2026 13:00
+  end: 12/25/2026 13:00
   weight:
     - rarity: 6
       weight: 0.02
@@ -4745,7 +4745,7 @@
   nameEn: 'Adulthood 101: Private Personal Tutoring!'
   revival: true
   start: 11/6/2026
-  end: 12/18/2026 13:00
+  end: 12/25/2026 13:00
   weight:
     - rarity: 6
       weight: 0.02
@@ -4768,7 +4768,7 @@
   nameEn: 120% Employment Rate! Dream School to Dream Job!
   revival: true
   start: 11/6/2026
-  end: 12/18/2026 13:00
+  end: 12/25/2026 13:00
   weight:
     - rarity: 6
       weight: 0.02
