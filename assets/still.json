@@ -4162,7 +4162,7 @@
       "charId": 5074,
       "seq": 70,
       "shared": [5074],
-      "group": [5074],
+      "group": [5074, 6149],
       "label": "wd_028",
       "image": "StillThumbnail_bg_todorf_storystill02_mosaic_004.webp",
       "animated": false
@@ -4171,7 +4171,7 @@
       "charId": 5074,
       "seq": 71,
       "shared": [5074],
-      "group": [5074],
+      "group": [5074, 6149],
       "label": "wd_029",
       "image": "StillThumbnail_bg_anagura_storystill01_mosaic_001.webp",
       "animated": false
@@ -4180,7 +4180,7 @@
       "charId": 5074,
       "seq": 72,
       "shared": [5074],
-      "group": [5074],
+      "group": [5074, 6149],
       "label": "log_018",
       "image": "StillThumbnail_bg_anagura_storystill02_mosaic_A001.webp",
       "animated": false
@@ -4693,7 +4693,7 @@
       "charId": 5089,
       "seq": 70,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "mdr_025",
       "image": "StillThumbnail_bg_deckert_storystill01_mosaic_001.webp",
       "animated": false
@@ -4702,7 +4702,7 @@
       "charId": 5089,
       "seq": 71,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "mdr_028",
       "image": "StillThumbnail_bg_sol_storystill01_mosaic_003.webp",
       "animated": false
@@ -4711,7 +4711,7 @@
       "charId": 5089,
       "seq": 72,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "ord_017",
       "image": "StillThumbnail_bg_dunk_storystill03_mosaic_007.webp",
       "animated": false
@@ -4720,7 +4720,7 @@
       "charId": 5089,
       "seq": 73,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "log_012",
       "image": "StillThumbnail_bg_worker_storystill01_mosaic_001.webp",
       "animated": false
@@ -4729,7 +4729,7 @@
       "charId": 5089,
       "seq": 74,
       "shared": [5089],
-      "group": [5089],
+      "group": [5089, 6147],
       "label": "log_018",
       "image": "StillThumbnail_bg_anagura_storystill02_mosaic_B001.webp",
       "animated": false
@@ -4796,6 +4796,15 @@
       "label": "log_014",
       "image": "StillThumbnail_bg_calhoun_storystill02_mosaic_001.webp",
       "animated": true
+    },
+    {
+      "charId": 5091,
+      "seq": 71,
+      "shared": [5091],
+      "group": [5091, 6148],
+      "label": "log_020",
+      "image": "StillThumbnail_bg_calhoun_storystill03_mosaic_003.webp",
+      "animated": false
     },
     {
       "charId": 5093,
@@ -5353,6 +5362,15 @@
       "group": [5120],
       "label": "main_008_013",
       "image": "StillThumbnail_bg_orihal_storystill01_mosaic_001.webp",
+      "animated": false
+    },
+    {
+      "charId": 5123,
+      "seq": 70,
+      "shared": [5123],
+      "group": [5123],
+      "label": "log_020",
+      "image": "StillThumbnail_bg_calhoun_storystill03_mosaic_003.webp",
       "animated": false
     },
     {
@@ -6145,7 +6163,7 @@
       "group": [],
       "label": "still03_equus",
       "image": "StillThumbnail_bg_equus_still03_mosaic_001.webp",
-      "animated": false
+      "animated": true
     },
     {
       "charId": 6015,
@@ -6686,6 +6704,15 @@
       "label": "log_014",
       "image": "StillThumbnail_bg_calhoun_storystill02_mosaic_001.webp",
       "animated": true
+    },
+    {
+      "charId": 6039,
+      "seq": 71,
+      "shared": [6039],
+      "group": [5064, 6039, 6146],
+      "label": "log_020",
+      "image": "StillThumbnail_bg_calhoun_storystill03_mosaic_003.webp",
+      "animated": false
     },
     {
       "charId": 6040,
