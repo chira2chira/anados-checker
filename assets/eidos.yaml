@@ -1132,3 +1132,39 @@
   limited: false
   release: 11/6/2026
   image: WeaponIcon_6040.png
+- id: 127
+  eidosId: 6041
+  unitId: 5037
+  nameJa: ダンジョントラブルブラザーズ
+  nameEn: Dungeon Trouble Bros
+  rarity: 6
+  limited: false
+  release: 12/25/2026
+  image: WeaponIcon_6041.png
+- id: 128
+  eidosId: 6042
+  unitId: 6079
+  nameJa: 不純同性交遊現地潜入調査
+  nameEn: Undercover Investigation into Illicit Same-Sex Encounters
+  rarity: 6
+  limited: false
+  release: 12/25/2026
+  image: WeaponIcon_6042.png
+- id: 129
+  eidosId: 6043
+  unitId: 6080
+  nameJa: スーパーモデルの男塾
+  nameEn: Men's Academy for Supermodels
+  rarity: 6
+  limited: false
+  release: 12/25/2026
+  image: WeaponIcon_6043.png
+- id: 130
+  eidosId: 6044
+  unitId: 5021
+  nameJa: ピオス先生がふたり！？
+  nameEn: Two Prof. Piuses?!
+  rarity: 6
+  limited: false
+  release: 12/25/2026
+  image: WeaponIcon_6044.png

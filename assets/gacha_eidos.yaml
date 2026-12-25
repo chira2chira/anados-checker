@@ -1,9 +1,26 @@
+- id: 10011
+  nameJa: エイドス装備スカウト 願いの力が冒険者を強くする！
+  nameEn: Eidos Scout The Power of Desire Makes Adventurers Stronger!
+  revival: false
+  start: 12/25/2026
+  end: 12/31/9999
+  weight:
+    - rarity: 6
+      weight: 0.02
+    - rarity: 5
+      weight: 0.1
+    - rarity: 4
+      weight: 0.5
+    - rarity: 3
+      weight: 0.38
+  pickUp: []
+  poolId: 16
 - id: 10010
   nameJa: エイドス装備スカウト 願いの力が冒険者を強くする！
   nameEn: Eidos Scout The Power of Desire Makes Adventurers Stronger!
   revival: false
   start: 10/30/2026
-  end: 12/31/9999
+  end: 12/25/2026 13:00
   weight:
     - rarity: 6
       weight: 0.02
@@ -618,3 +635,28 @@
     - name: 今夜船長は人肌恋しいウルフマン
       weight: 0.01
   poolId: 15
+- id: 19
+  nameJa: メリークリスマス！冒険者のワクワク性夜に屋根から侵入！
+  nameEn: Merry Christmas! A Thrilling Time Awaits You This Hole-y Night by Breaking in Through the Roof!
+  revival: false
+  start: 12/25/2026
+  end: 2/5/2027 13:00
+  weight:
+    - rarity: 6
+      weight: 0.02
+    - rarity: 5
+      weight: 0.1
+    - rarity: 4
+      weight: 0.5
+    - rarity: 3
+      weight: 0.34
+  pickUp:
+    - name: ダンジョントラブルブラザーズ
+      weight: 0.01
+    - name: 不純同性交遊現地潜入調査
+      weight: 0.01
+    - name: スーパーモデルの男塾
+      weight: 0.01
+    - name: ピオス先生がふたり！？
+      weight: 0.01
+  poolId: 16
