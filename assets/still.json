@@ -892,6 +892,15 @@
       "animated": false
     },
     {
+      "charId": 2028,
+      "seq": 71,
+      "shared": [2028],
+      "group": [2028, 6145],
+      "label": "log_022",
+      "image": "StillThumbnail_bg_salaryman_storystill01_mosaic_001.webp",
+      "animated": false
+    },
+    {
       "charId": 2029,
       "seq": 20,
       "shared": [2029],
@@ -2882,6 +2891,15 @@
     },
     {
       "charId": 5021,
+      "seq": 21,
+      "shared": [5021],
+      "group": [5021, 5113, 6071],
+      "label": "still05_pius_eidos",
+      "image": "StillThumbnail_bg_pius_still05_mosaic_001.webp",
+      "animated": true
+    },
+    {
+      "charId": 5021,
       "seq": 70,
       "shared": [5021],
       "group": [5021, 5113, 6071],
@@ -3247,6 +3265,15 @@
       "group": [5037, 6087, 95037, 96087],
       "label": "still05_pollonorta_eidos",
       "image": "StillThumbnail_bg_pollonorta_still05_mosaic_001.webp",
+      "animated": true
+    },
+    {
+      "charId": 5037,
+      "seq": 22,
+      "shared": [5037, 95037],
+      "group": [5037, 6087, 95037, 96087],
+      "label": "still07_pollonorta_eidos",
+      "image": "StillThumbnail_bg_pollonorta_still07_mosaic_001.webp",
       "animated": true
     },
     {
@@ -5263,7 +5290,7 @@
       "group": [],
       "label": "still01_tsukimaru",
       "image": "StillThumbnail_bg_tsukimaru_still01_mosaic_001.webp",
-      "animated": false
+      "animated": true
     },
     {
       "charId": 5112,
@@ -7129,6 +7156,15 @@
       "animated": false
     },
     {
+      "charId": 6073,
+      "seq": 70,
+      "shared": [6073],
+      "group": [6073, 6107],
+      "label": "log_022",
+      "image": "StillThumbnail_bg_salaryman_storystill01_mosaic_001.webp",
+      "animated": false
+    },
+    {
       "charId": 6074,
       "seq": 1,
       "shared": [6074],
@@ -7247,6 +7283,15 @@
     },
     {
       "charId": 6079,
+      "seq": 21,
+      "shared": [6079],
+      "group": [6079],
+      "label": "still04_ittetsu_eidos",
+      "image": "StillThumbnail_bg_ittetsu_still04_mosaic_002.webp",
+      "animated": true
+    },
+    {
+      "charId": 6079,
       "seq": 70,
       "shared": [6079],
       "group": [6079],
@@ -7270,6 +7315,15 @@
       "group": [],
       "label": "still02_zetto",
       "image": "StillThumbnail_bg_zetto_still02_mosaic_001.webp",
+      "animated": true
+    },
+    {
+      "charId": 6080,
+      "seq": 20,
+      "shared": [6080],
+      "group": [6080, 6116],
+      "label": "still03_zetto_eidos",
+      "image": "StillThumbnail_bg_zed_still03_mosaic_001.webp",
       "animated": true
     },
     {
