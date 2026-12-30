@@ -203,8 +203,10 @@ function getLabel(label: string, stillLabels: StillLabel[]) {
     const [, capter] = label.split("_");
     return `Chapter ${Number(capter)}`;
   }
+  // ラベルは「ID_連番」形式。dbがdbm_020に一致しないよう区切りの_まで含めて比較する
+  // ht_001のようにID自体が_を含む場合があるため、_での分割はしない
   for (const stillLabel of stillLabels) {
-    if (label.startsWith(stillLabel.id)) {
+    if (label.startsWith(`${stillLabel.id}_`)) {
       return `Event ${stillLabel.prefix}`;
     }
   }
