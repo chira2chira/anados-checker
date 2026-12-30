@@ -3624,3 +3624,23 @@
   limited: true
   release: 12/18/2026
   image: FS_6149_1.png
+- id: 371
+  unitId: 5124
+  nameJa: イサック
+  nameEn: Isaac
+  rarity: 5
+  class: caster
+  deployment: high
+  limited: false
+  release: 1/1/2027
+  image: FS_5124_1.png
+- id: 372
+  unitId: 6150
+  nameJa: アベルカイン
+  nameEn: Abelcain
+  rarity: 6
+  class: fighter
+  deployment: low
+  limited: false
+  release: 1/1/2027
+  image: FS_6150_1.png
