@@ -7642,6 +7642,15 @@
       "animated": false
     },
     {
+      "charId": 6150,
+      "seq": 70,
+      "shared": [6150],
+      "group": [6150],
+      "label": "dbm_020",
+      "image": "StillThumbnail_bg_ablecain_storystill01_mosaic_001.webp",
+      "animated": true
+    },
+    {
       "charId": 7001,
       "seq": 1,
       "shared": [7001],

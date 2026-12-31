@@ -5564,3 +5564,24 @@
     - name: クラッカトック
       weight: 0.01
   poolId: 26
+- id: 292
+  nameJa: 新年早々、モラル逸脱！禁断の悪魔合体から始まる未年
+  nameEn: Crossing Moral Lines to Start the New Year Off! The Year of the Sheep Begins with Forbidden “Demonic Union”!
+  revival: false
+  start: 1/1/2027
+  end: 2/12/2027 13:00
+  weight:
+    - rarity: 6
+      weight: 0.02
+    - rarity: 5
+      weight: 0.1
+    - rarity: 4
+      weight: 0.5
+    - rarity: 3
+      weight: 0.36
+  pickUp:
+    - name: アベルカイン
+      weight: 0.01
+    - name: イサック
+      weight: 0.01
+  poolId: 27
